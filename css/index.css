@@ -1,0 +1,65 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(140deg, #880d1e , #f26a8d);
+  color: #212121;
+  min-height: 100vh;
+}
+
+.start-tab{
+  background-color: #f49cbb;
+  display: flex;
+  flex-direction: column;
+  align-items:center;
+  justify-content: center;
+  border: none;
+  border-color: #cbeef3;
+  border-radius: 20px;
+  width:600px;
+  padding: 40px 20px;
+  text-overflow: ellipsis;
+  overflow-wrap: break-word;
+}
+
+.welcome{
+  font-family: cursive;
+  font-size: 44px;
+}
+
+.starter-description{
+  font-family:system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  font-weight: bold;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  font-size: 18px;
+  text-align: center;
+}
+
+.start-button{
+  padding: 5px 20px;
+  background-color: #cbeef3;
+  font-family: monospace;
+  font-size: 20px;
+  border: none;
+  box-shadow: 0px 0px 14px rgba(0, 0, 0, 0.6);
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.start-button:hover{
+  transition: 50ms;
+  transform: scale(1.2);
+}
+
+.start-button:active{
+  transition:250ms;
+  transform: scale(1.1);
+}
